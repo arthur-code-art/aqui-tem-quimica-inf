@@ -550,7 +550,7 @@
           injetarCertificadosNoPassaporte();
         }
       });
-      obs.observe(document.body, { childList: true, subtree: true });
+      obs.observe(document.body, { childList: true, subtree: false });
     }
   });
 })();

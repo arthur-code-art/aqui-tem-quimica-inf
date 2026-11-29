@@ -100,7 +100,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Dissociação iônica completa em água",
+      "equacao": "NaCl(s) —(H₂O)→ Na⁺(aq) + Cl⁻(aq)",
+      "explicacao": "Libera íons Na⁺ e Cl⁻ livres que realçam o sabor dos alimentos e tornam a solução condutora."
+    }
   },
   {
     "slug": "oxido-de-aluminio",
@@ -202,7 +207,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Passivação protetora do alumínio",
+      "equacao": "4 Al(s) + 3 O₂(g) → 2 Al₂O₃(s)",
+      "explicacao": "Forma instantaneamente uma película microscópica e transparente de alumina que protege esquadrias de alumínio da corrosão."
+    }
   },
   {
     "slug": "agua",
@@ -304,7 +314,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Autoionização da água potável",
+      "equacao": "2 H₂O(l) ⇌ H₃O⁺(aq) + OH⁻(aq)",
+      "explicacao": "A água pura mantém equilíbrio neutro (pH = 7,0 a 25 °C) e atua como solvente biológico e químico no campus."
+    }
   },
   {
     "slug": "acido-linoleico",
@@ -407,7 +422,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Comportamento químico no cotidiano",
+      "equacao": "C18H32O2 (Ácido)",
+      "explicacao": "Ácido: composto que, em água, libera H⁺ como único cátion. Na forma livre, possui grupo carboxila (–COOH) e atua como ácido fraco."
+    }
   },
   {
     "slug": "oxido-de-cromo-iii",
@@ -543,7 +563,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Passivação do aço inoxidável",
+      "equacao": "4 Cr(s) + 3 O₂(g) → 2 Cr₂O₃(s)",
+      "explicacao": "Cria uma barreira invisível e autorregenerativa sobre bebedouros, pias e corrimãos de aço inox contra ferrugem."
+    }
   },
   {
     "slug": "lauril-sulfato-de-sodio",
@@ -646,7 +671,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Formação de micelas detergentes",
+      "equacao": "C₁₂H₂₅OSO₃Na(s) —(H₂O)→ Na⁺(aq) + C₁₂H₂₅OSO₃⁻(aq)",
+      "explicacao": "A cauda apolar prende a gordura enquanto a cabeça polar interage com a água, lavando a sujeira."
+    }
   },
   {
     "slug": "hidroxido-de-calcio",
@@ -820,7 +850,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Carbonatação (cura da cal e argamassa)",
+      "equacao": "Ca(OH)₂(s) + CO₂(g) → CaCO₃(s) + H₂O(l)",
+      "explicacao": "A cal hidratada absorve CO₂ do ar e endurece formando carbonato de cálcio sólido nas guias e paredes."
+    }
   },
   {
     "slug": "hipoclorito-de-sodio",
@@ -923,7 +958,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Hidrólise alcalina e ação desinfetante",
+      "equacao": "NaClO(aq) + H₂O(l) ⇌ Na⁺(aq) + OH⁻(aq) + HClO(aq)",
+      "explicacao": "O ácido hipocloroso (HClO) gerado oxida bactérias e fungos, desinfetando superfícies e sanitários."
+    }
   },
   {
     "slug": "carbonato-de-calcio",
@@ -1043,7 +1083,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Estabilidade mineral e reação com chuva ácida",
+      "equacao": "CaCO₃(s) + 2 H⁺(aq) → Ca²⁺(aq) + H₂O(l) + CO₂(g)↑",
+      "explicacao": "Compõe concretos, giz, calcário e revestimentos, neutralizando ácidos presentes no solo e na água."
+    }
   },
   {
     "slug": "hidroxido-de-sodio",
@@ -1146,7 +1191,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Saponificação de gorduras (limpeza/sabão)",
+      "equacao": "Triglicerídeo + 3 NaOH(aq) → Glicerol + 3 Sabão (R-COONa)",
+      "explicacao": "Dissocia-se liberando OH⁻ e transforma óleos e gorduras em sais solúveis (sabão) removidos pela água."
+    }
   },
   {
     "slug": "dioxido-de-titanio",
@@ -1282,7 +1332,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Dispersão de luz e fotocatálise UV",
+      "equacao": "TiO₂ + hν (UV) → e⁻ + h⁺ (proteção e pigmentação branca)",
+      "explicacao": "Reflete intensamente a luz visível dando brancura opaca a tintas e revestimentos expostos ao sol."
+    }
   },
   {
     "slug": "dioxido-de-silicio",
@@ -1419,7 +1474,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Rede covalente da areia, vidro e concreto",
+      "equacao": "SiO₂(s) + 2 NaOH(l) —(Δ)→ Na₂SiO₃(s) + H₂O(g)",
+      "explicacao": "Ligações fortes Si–O conferem transparência aos vidros e alta resistência mecânica à areia e ao concreto."
+    }
   },
   {
     "slug": "hidroxido-de-ferro-iii",
@@ -1520,7 +1580,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Formação e desidratação da ferrugem hidratada",
+      "equacao": "4 Fe(s) + 3 O₂(g) + 6 H₂O(l) → 4 Fe(OH)₃(s) → 2 Fe₂O₃·3H₂O",
+      "explicacao": "Na presença de umidade e oxigênio, o ferro metálico oxida formando o precipitado alaranjado nos escaninhos e grades."
+    }
   },
   {
     "slug": "acido-sulfurico",
@@ -1640,7 +1705,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Ionização e funcionamento em bateria chumbo-ácido",
+      "equacao": "Pb(s) + PbO₂(s) + 2 H₂SO₄(aq) ⇌ 2 PbSO₄(s) + 2 H₂O(l)",
+      "explicacao": "Atua como eletrólito forte em baterias automotivas no estacionamento, gerando corrente elétrica na partida."
+    }
   },
   {
     "slug": "bicarbonato-de-sodio",
@@ -1742,7 +1812,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Decomposição térmica e fermentação química",
+      "equacao": "2 NaHCO₃(s) —(Δ)→ Na₂CO₃(s) + H₂O(g)↑ + CO₂(g)↑",
+      "explicacao": "Ao aquecer ou reagir com ácidos, libera CO₂ que faz massas crescerem ou abafa chamas."
+    }
   },
   {
     "slug": "hidroxido-de-amonio",
@@ -1844,7 +1919,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Equilíbrio alcalino em desengordurantes",
+      "equacao": "NH₃(g) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq)",
+      "explicacao": "Gera meio básico volátil que remove sujeira sem deixar resíduos sólidos após evaporar."
+    }
   },
   {
     "slug": "oxido-de-indio",
@@ -1945,7 +2025,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Condução transparente em telas (filme ITO)",
+      "equacao": "In₂O₃ + SnO₂ (dopagem) → Filme condutor transparente (ITO)",
+      "explicacao": "Permite que a luz atravesse a tela do monitor enquanto conduz os sinais elétricos da imagem e do toque."
+    }
   },
   {
     "slug": "titanato-de-bario",
@@ -2045,7 +2130,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Polarização dielétrica em capacitores",
+      "equacao": "BaCO₃(s) + TiO₂(s) —(Δ)→ BaTiO₃(s) + CO₂(g)↑",
+      "explicacao": "Sua estrutura cristalina perovskita armazena energia elétrica em placas eletrônicas sem conduzir corrente contínua."
+    }
   },
   {
     "slug": "oxido-de-boro",
@@ -2146,7 +2236,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Comportamento químico no cotidiano",
+      "equacao": "B2O3 (Óxido)",
+      "explicacao": "Óxido: composto binário em que o oxigênio é o mais eletronegativo. Ácido: reage com água formando ácido bórico e com bases formando boratos."
+    }
   },
   {
     "slug": "dioxido-de-carbono",
@@ -2266,7 +2361,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Equilíbrio ácido na água e na respiração",
+      "equacao": "CO₂(g) + H₂O(l) ⇌ H₂CO₃(aq) ⇌ H⁺(aq) + HCO₃⁻(aq)",
+      "explicacao": "Ao se dissolver em água ou bebidas, forma ácido carbônico; nas plantas do jardim é fixado na fotossíntese."
+    }
   },
   {
     "slug": "acido-oxalico",
@@ -2368,7 +2468,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Comportamento químico no cotidiano",
+      "equacao": "H2C2O4 (Ácido)",
+      "explicacao": "Ácido: composto que, em água, libera H⁺ como único cátion."
+    }
   },
   {
     "slug": "acido-malico",
@@ -2469,7 +2574,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Comportamento químico no cotidiano",
+      "equacao": "C4H6O5 (Ácido)",
+      "explicacao": "Ácido: composto que, em água, libera H⁺ como único cátion."
+    }
   },
   {
     "slug": "acido-citrico",
@@ -2571,7 +2681,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Ionização em frutas cítricas e alimentos",
+      "equacao": "C₆H₈O₇(aq) ⇌ H⁺(aq) + C₆H₇O₇⁻(aq)",
+      "explicacao": "Atua como acidulante e antioxidante natural em sucos, temperos e alimentos."
+    }
   },
   {
     "slug": "oxido-de-ferro-iii",
@@ -2674,7 +2789,12 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Corrosão atmosférica do ferro (ferrugem)",
+      "equacao": "4 Fe(s) + 3 O₂(g) → 2 Fe₂O₃(s)",
+      "explicacao": "O contato contínuo de grades e postes de ferro com oxigênio e umidade oxida o metal formando a camada alaranjada."
+    }
   },
   {
     "slug": "sulfato-de-bario",
@@ -2777,6 +2897,11 @@
         "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
         "url": ""
       }
-    ]
+    ],
+    "reacaoCampus": {
+      "titulo": "Precipitação de alta insolubilidade",
+      "equacao": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)↓",
+      "explicacao": "Forma um sólido denso, branco e quimicamente inerte, seguro como pigmento e carga mineral."
+    }
   }
 ]

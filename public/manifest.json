@@ -1,0 +1,19 @@
+{
+  "name": "AQUI TEM QUÍMICA! — UFCIMG Divinópolis",
+  "short_name": "AquiTemQuímica",
+  "description": "Projeto interativo de Química Inorgânica — 1º Ano de Informática · UFCIMG — Escola de Aplicação, Divinópolis (MG).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0614",
+  "theme_color": "#0b0614",
+  "lang": "pt-BR",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/img/icon-pwa.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

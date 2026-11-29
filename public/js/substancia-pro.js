@@ -486,8 +486,9 @@
             ? 'Substância corrosiva/irritante: mantenha distância segura, nunca faça misturas domésticas e observe apenas visualmente.'
             : 'Projeto estritamente observacional e educativo: não toque, não abra embalagens e nunca misture produtos de limpeza.');
 
-        var equacaoHtml = sub.equacao
-          ? '<div class="sub-info-box sub-card sub-anim-in" style="margin-top:14px;"><div class="sub-kicker">⚗️ EQUAÇÃO QUÍMICA</div><div class="sub-eq">' + esc(sub.equacao) + '</div></div>'
+        var rc = sub.reacaoCampus || (sub.equacao ? { titulo: 'Equação química', equacao: sub.equacao, explicacao: '' } : null);
+        var equacaoHtml = rc && rc.equacao
+          ? '<div class="sub-info-box sub-card sub-anim-in" style="margin-top:14px;"><div class="sub-kicker">⚡ REAÇÃO QUÍMICA NO LOCAL — ' + esc((rc.titulo || 'EQUAÇÃO').toUpperCase()) + '</div><div class="sub-eq">' + esc(rc.equacao) + '</div>' + (rc.explicacao ? '<p class="sub-body" style="margin-top:8px;opacity:0.9;">' + esc(rc.explicacao) + '</p>' : '') + '</div>'
           : '';
 
         var propsFisHtml =

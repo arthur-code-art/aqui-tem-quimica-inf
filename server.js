@@ -14,6 +14,7 @@ require('./lib/anti-copia')(app);
 app.get('/plaquinhas', (req, res) => res.sendFile(require('path').join(__dirname, 'public', 'plaquinhas.html')));
 app.get('/tabela', (req, res) => res.sendFile(require('path').join(__dirname, 'public', 'tabela.html')));
 require('./lib/quimicobot-ia')(app);
+require('./lib/scanner-rotulo')(app);
 app.get('/api/extras-dados', (req, res) => {
   try {
     const p = require('path').join(__dirname, 'data', 'substancias.json');

@@ -3,7 +3,7 @@
     instagramHandle: '@primeiro.gp', // Troque pelo @ real da turma (ex: '@1inf.cefet')
     metaBrinde: 38,                        // 38 = 100% das plaquinhas (altere se quiser liberar antes)
     tituloProjeto: 'AQUI TEM QUÍMICA!',
-    subtituloSala: '1º Ano de Informática • CEFET-MG'
+    subtituloSala: '1º Ano de Informática · UFCIMG — Escola de Aplicação, Divinópolis (MG)'
   };
 
   var KEY_VIS = 'atq_plaquinhas_visitadas_v1';

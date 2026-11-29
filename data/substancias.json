@@ -67,7 +67,38 @@
           "responsavel": "Responsável pelo Restaurante",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G01-P1.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido cristalino cúbico (a 25 °C)",
+      "cor": "Branco / incolor translúcido",
+      "solubilidadeAgua": "Muito solúvel em água (~360 g/L a 25 °C)"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Dissocia-se totalmente em íons Na⁺ e Cl⁻ sem sofrer hidrólise",
+      "caraterAcidoBasico": "Sal neutro (pH = 7,0 em água pura)",
+      "condutividadeEletrica": "Não conduz quando sólido; excelente condutor em solução aquosa e quando fundido",
+      "reacoesCaracteristicas": "Por eletrólise aquosa (processo cloro-álcali) produz NaOH, Cl₂ e H₂; precipita AgCl branco ao reagir com AgNO₃"
+    },
+    "usoPrincipal": "Indústria química (produção de soda cáustica e cloro), alimentação humana e conservação de alimentos",
+    "usosEspecificos": [
+      "Preparo de soro fisiológico (solução isotônica 0,9%) em hospitais e clínicas",
+      "Degelo de estradas em países de inverno rigoroso (abaixa o ponto de congelamento da água)"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 5234: Cloreto de sódio (NaCl). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/5234. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5234"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Cloreto de sódio (NaCl). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=NaCl&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=NaCl&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -138,7 +169,38 @@
           "responsavel": "Responsável pelo Restaurante",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G01-P2.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido cristalino de altíssima dureza (9 na escala Mohs — coríndon)",
+      "cor": "Branco (ou colorido em gemas como rubi e safira)",
+      "solubilidadeAgua": "Insolúvel em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Não reage com água; forma camada passivadora que protege o alumínio da corrosão",
+      "caraterAcidoBasico": "Óxido anfótero (reage tanto com ácidos fortes quanto com bases fortes)",
+      "condutividadeEletrica": "Excelente isolante elétrico e bom condutor térmico",
+      "reacoesCaracteristicas": "Sofre eletrólise ígnea (processo Hall-Héroult) para obtenção de alumínio metálico"
+    },
+    "usoPrincipal": "Obtenção industrial de alumínio metálico, abrasivos (lixas/rebolos) e cerâmicas técnicas",
+    "usosEspecificos": [
+      "Fabricação de velas de ignição automotivas e isoladores elétricos de alta tensão",
+      "Próteses ortopédicas (cabeças de fêmur cerâmicas) pela biocompatibilidade e resistência ao desgaste"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 9989226: Óxido de alumínio (Al2O3). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/9989226. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/9989226"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Óxido de alumínio (Al2O3). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=Al2O3&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=Al2O3&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -209,7 +271,38 @@
           "responsavel": "Responsável pelo Restaurante",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G01-P3.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Líquido (a 25 °C e 1 atm)",
+      "cor": "Incolor em pequenas camadas (levemente azulada em grandes volumes)",
+      "solubilidadeAgua": "É o solvente universal para compostos polares e iônicos"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Sofre autoionização discreta (2 H₂O ⇌ H₃O⁺ + OH⁻)",
+      "caraterAcidoBasico": "Neutro / Anfótero (atua como ácido ou base dependendo do reagente)",
+      "condutividadeEletrica": "Água pura é má condutora; com íons dissolvidos conduz eletricidade",
+      "reacoesCaracteristicas": "Reage com óxidos ácidos formando ácidos e com óxidos básicos formando bases; participa de reações de hidrólise"
+    },
+    "usoPrincipal": "Abastecimento humano, agricultura, geração de energia hidrelétrica e solvente industrial universal",
+    "usosEspecificos": [
+      "Refrigeração de reatores, caldeiras e sistemas térmicos industriais",
+      "Produção de hidrogênio verde por eletrólise em projetos de energia limpa"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 962: Água (Óxido de di-hidrogênio) (H2O). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/962. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/962"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Água (Óxido de di-hidrogênio) (H2O). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=H2O&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=H2O&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -281,7 +374,38 @@
           "responsavel": "Responsável pelo Restaurante",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G01-P4.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Líquido ou sólido solúvel em solução aquosa",
+      "cor": "Incolor ou branco",
+      "solubilidadeAgua": "Solúvel em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Sofre ionização liberando cátions H⁺ (H₃O⁺)",
+      "caraterAcidoBasico": "Ácido (pH < 7)",
+      "condutividadeEletrica": "Conduz eletricidade em solução aquosa",
+      "reacoesCaracteristicas": "Reage com bases em neutralização formando sal e água; reage com carbonatos liberando CO₂"
+    },
+    "usoPrincipal": "Processos químicos industriais, controle de pH e formulações cotidianas",
+    "usosEspecificos": [
+      "Ajuste e controle de pH em processos laboratoriais e industriais",
+      "Síntese de sais inorgânicos e compostos químicos derivados"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 5280450: Ácido linoleico (Ácido cis,cis-9,12-octadecadienoico) (C18H32O2). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/5280450. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5280450"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Ácido linoleico (Ácido cis,cis-9,12-octadecadienoico) (C18H32O2). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=C18H32O2&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=C18H32O2&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -358,7 +482,8 @@
           "responsavel": "Responsável pelo Restaurante",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G01-P5.jpg"
       },
       {
         "codigo": "INF-G04-P2",
@@ -371,7 +496,8 @@
           "responsavel": "Coordenação do Prédio 6",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G04-P2.jpg"
       },
       {
         "codigo": "INF-G05-P4",
@@ -384,7 +510,38 @@
           "responsavel": "Responsável pela Portaria",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G05-P4.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido cristalino em pó muito duro",
+      "cor": "Verde-oliva / verde-esmeralda opaco",
+      "solubilidadeAgua": "Insolúvel em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Quimicamente inerte em água; forma película invisível que impede a ferrugem do aço inox",
+      "caraterAcidoBasico": "Óxido anfótero muito estável",
+      "condutividadeEletrica": "Isolante / semicondutor de baixa condutividade",
+      "reacoesCaracteristicas": "Resiste à maioria dos ácidos e bases à temperatura ambiente; atua como catalisador industrial em alta temperatura"
+    },
+    "usoPrincipal": "Passivação anticorrosiva do aço inoxidável, pigmento verde permanente e polimento de precisão",
+    "usosEspecificos": [
+      "Pasta abrasiva verde usada para afiar lâminas cirúrgicas, navalhas e ferramentas de corte",
+      "Pigmento verde de alta estabilidade térmica em cerâmicas, vidros e tintas industriais"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 517277: Óxido de cromo(III) (Cr2O3). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/517277. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/517277"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Óxido de cromo(III) (Cr2O3). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=Cr2O3&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=Cr2O3&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -456,7 +613,38 @@
           "responsavel": "Coordenação do Prédio 3",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G02-P1.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido em pó fino, flocos ou agulhas",
+      "cor": "Branco a creme claro",
+      "solubilidadeAgua": "Muito solúvel em água (~130 g/L), formando espuma abundante"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Dissocia-se em Na⁺ e no ânion anfifílico C₁₂H₂₅OSO₃⁻, formando micelas que emulsificam gorduras",
+      "caraterAcidoBasico": "Sal aniônico neutro a levemente alcalino (pH ≈ 7,5–9,0)",
+      "condutividadeEletrica": "Conduz eletricidade em solução aquosa por ser um tensoativo iônico",
+      "reacoesCaracteristicas": "Reduz drasticamente a tensão superficial da água e desnatura proteínas/membranas lipídicas"
+    },
+    "usoPrincipal": "Tensoativo espumante e detergente em produtos de higiene pessoal e limpeza industrial",
+    "usosEspecificos": [
+      "Eletroforese em gel (SDS-PAGE) em laboratórios de biologia molecular para separar proteínas",
+      "Desengraxante pesado para remoção de óleos em pisos e peças mecânicas"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 3423265: Dodecil sulfato de sódio (Lauril sulfato de sódio) (C12H25NaO4S). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/3423265. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3423265"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Dodecil sulfato de sódio (Lauril sulfato de sódio) (C12H25NaO4S). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=C12H25NaO4S&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=C12H25NaO4S&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -543,7 +731,8 @@
           "responsavel": "Coordenação do Prédio 3",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G02-P2.jpg"
       },
       {
         "codigo": "INF-G03-P1",
@@ -556,7 +745,8 @@
           "responsavel": "Coordenação do Prédio 1",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G03-P1.jpg"
       },
       {
         "codigo": "INF-G05-P3",
@@ -569,7 +759,8 @@
           "responsavel": "Responsável pela Portaria",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G05-P3.jpg"
       },
       {
         "codigo": "INF-G08-P3",
@@ -582,7 +773,8 @@
           "responsavel": "Direção do Campus",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G08-P3.jpg"
       },
       {
         "codigo": "INF-G09-P3",
@@ -595,7 +787,38 @@
           "responsavel": "Professor(a) de Educação Física",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G09-P3.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido em pó fino (cal hidratada/extinta)",
+      "cor": "Branco",
+      "solubilidadeAgua": "Pouco solúvel em água (~1,7 g/L a 20 °C; a suspensão é chamada leite de cal)"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "A fração dissolvida dissocia-se totalmente em Ca²⁺ e 2 OH⁻",
+      "caraterAcidoBasico": "Base forte (embora pouco solúvel)",
+      "condutividadeEletrica": "A solução saturada (água de cal) conduz eletricidade moderadamente",
+      "reacoesCaracteristicas": "Reage com CO₂ atmosférico formando carbonato de cálcio insolúvel (endurecimento de argamassas) e neutraliza solos e águas ácidas"
+    },
+    "usoPrincipal": "Construção civil (argamassas, rebocos e estabilização de solos) e tratamento de água",
+    "usosEspecificos": [
+      "Floculação e ajuste de pH em Estações de Tratamento de Água (ETAs)",
+      "Purificação do caldo de cana-de-açúcar na indústria sucroalcooleira"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 6093208: Hidróxido de cálcio (Ca(OH)2). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/6093208. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6093208"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Hidróxido de cálcio (Ca(OH)2). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=Ca(OH)2&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=Ca(OH)2&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -667,7 +890,38 @@
           "responsavel": "Coordenação do Prédio 3",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G02-P3.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Comercializado como líquido em solução aquosa (água sanitária 2% a 2,5% ou industrial 12%)",
+      "cor": "Amarelo-esverdeado pálido",
+      "solubilidadeAgua": "Altamente solúvel em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Dissocia-se em Na⁺ e ClO⁻; o íon hipoclorito sofre hidrólise gerando OH⁻",
+      "caraterAcidoBasico": "Sal básico (pH ≈ 11,5–12,5)",
+      "condutividadeEletrica": "Boa condutividade elétrica em solução aquosa",
+      "reacoesCaracteristicas": "Forte agente oxidante e alvejante; reage perigosamente com ácidos liberando gás cloro tóxico (Cl₂) e com amônia formando cloraminas"
+    },
+    "usoPrincipal": "Desinfecção de água potável, saneamento, branqueamento têxtil e higiene doméstica",
+    "usosEspecificos": [
+      "Irrigação desinfetante de canais radiculares na odontologia (endodontia)",
+      "Alvejamento de fibras de algodão e polpa de celulose na indústria têxtil"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 23665760: Hipoclorito de sódio (NaClO). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/23665760. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/23665760"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Hipoclorito de sódio (NaClO). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=NaClO&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=NaClO&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -742,7 +996,8 @@
           "responsavel": "Coordenação do Prédio 3",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G02-P4.jpg"
       },
       {
         "codigo": "INF-G04-P3",
@@ -755,7 +1010,38 @@
           "responsavel": "Coordenação do Prédio 6",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G04-P3.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido cristalino (calcita/aragonita) ou em pó mineral",
+      "cor": "Branco (ou acinzentado/creme com impurezas)",
+      "solubilidadeAgua": "Praticamente insolúvel em água pura (~0,013 g/L); dissolve-se em água ácida"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Dissolução mínima em água pura com leve hidrólise básica do íon CO₃²⁻",
+      "caraterAcidoBasico": "Sal básico (neutraliza ácidos)",
+      "condutividadeEletrica": "Isolante no estado sólido; condutividade muito baixa em água pura",
+      "reacoesCaracteristicas": "Efervesce vigorosamente com ácidos liberando CO₂ (CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂); decompõe-se termicamente em cal viva (CaO) e CO₂"
+    },
+    "usoPrincipal": "Fabricação de cimento Portland, correção da acidez de solos agrícolas (calagem) e indústria de papel/plásticos",
+    "usosEspecificos": [
+      "Suplemento alimentar de cálcio e antiácido na indústria farmacêutica",
+      "Correção do pH de solos ácidos (calagem) para aumentar a produtividade agrícola"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 10112: Carbonato de cálcio (CaCO3). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/10112. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/10112"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Carbonato de cálcio (CaCO3). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=CaCO3&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=CaCO3&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -827,7 +1113,38 @@
           "responsavel": "Coordenação do Prédio 3",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G02-P5.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido cristalino em escamas ou pérolas (altamente higroscópico)",
+      "cor": "Branco",
+      "solubilidadeAgua": "Muito solúvel em água (~1110 g/L a 20 °C) com forte liberação de calor"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Dissocia-se totalmente em íons Na⁺ e OH⁻",
+      "caraterAcidoBasico": "Base forte (alcalino)",
+      "condutividadeEletrica": "Excelente condutor de eletricidade em solução aquosa e no estado fundido",
+      "reacoesCaracteristicas": "Neutraliza ácidos formando sais de sódio; realiza saponificação de gorduras e óleos; absorve CO₂ do ar formando Na₂CO₃"
+    },
+    "usoPrincipal": "Indústria de papel e celulose, fabricação de sabões/detergentes e refino de bauxita para alumínio",
+    "usosEspecificos": [
+      "Processo Bayer de purificação da bauxita para obtenção de alumínio metálico",
+      "Branqueamento e mercerização de fibras de algodão na indústria têxtil"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 14798: Hidróxido de sódio (NaOH). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/14798. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/14798"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Hidróxido de sódio (NaOH). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=NaOH&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=NaOH&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -904,7 +1221,8 @@
           "responsavel": "Coordenação do Prédio 1",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G03-P2.jpg"
       },
       {
         "codigo": "INF-G05-P1",
@@ -917,7 +1235,8 @@
           "responsavel": "Responsável pela Portaria",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G05-P1.jpg"
       },
       {
         "codigo": "INF-G09-P1",
@@ -930,7 +1249,38 @@
           "responsavel": "Professor(a) de Educação Física",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G09-P1.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido cristalino em pó finíssimo (rutilo ou anatase)",
+      "cor": "Branco brilhante (altíssimo índice de refração)",
+      "solubilidadeAgua": "Insolúvel em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Inerte em água; sob luz UV pode atuar como fotocatalisador decompondo matéria orgânica",
+      "caraterAcidoBasico": "Óxido anfótero / quimicamente inerte",
+      "condutividadeEletrica": "Semicondutor de banda larga (isolante em condições comuns)",
+      "reacoesCaracteristicas": "Extremamente resistente ao ataque ácido e básico comum; absorve e reflete fortemente radiação ultravioleta (UV-A e UV-B)"
+    },
+    "usoPrincipal": "Pigmento branco universal (tintas, plásticos, papéis) e filtro solar físico em cosméticos",
+    "usosEspecificos": [
+      "Protetores solares físicos para bloquear raios UV sem penetrar na pele",
+      "Revestimentos autolimpantes e pisos fotocatalíticos que degradam poluentes sob luz solar"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 26042: Dióxido de titânio (TiO2). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/26042. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/26042"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Dióxido de titânio (TiO2). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=TiO2&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=TiO2&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1008,7 +1358,8 @@
           "responsavel": "Coordenação do Prédio 1",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G03-P3.jpg"
       },
       {
         "codigo": "INF-G05-P2",
@@ -1021,7 +1372,8 @@
           "responsavel": "Responsável pela Portaria",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G05-P2.jpg"
       },
       {
         "codigo": "INF-G06-P1",
@@ -1034,7 +1386,38 @@
           "responsavel": "Responsável pelo Laboratório de Informática",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G06-P1.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido cristalino (quartzo/areia) ou amorfo de alta dureza",
+      "cor": "Incolor / branco (varia com impurezas)",
+      "solubilidadeAgua": "Insolúvel em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Não reage com água à temperatura ambiente",
+      "caraterAcidoBasico": "Óxido ácido (reage com bases fortes fundidas formando silicatos)",
+      "condutividadeEletrica": "Isolante elétrico (dielétrico amplamente usado em microchips)",
+      "reacoesCaracteristicas": "Altamente inerte frente à maioria dos ácidos; reage com ácido fluorídrico (HF) formando SiF₄ e com Na₂CO₃ a altas temperaturas para produzir vidro"
+    },
+    "usoPrincipal": "Fabricação de vidros, concreto/argamassa, fibras ópticas e semicondutores de silício",
+    "usosEspecificos": [
+      "Produção de fibras ópticas de altíssima pureza para internet de alta velocidade",
+      "Sílica gel em sachês dessecantes para proteger medicamentos e eletrônicos contra umidade"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 24261: Dióxido de silício (SiO2). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/24261. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/24261"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Dióxido de silício (SiO2). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=SiO2&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=SiO2&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1104,7 +1487,38 @@
           "responsavel": "Coordenação do Prédio 1",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G03-P4.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido amorfo ou precipitado gelatinoso",
+      "cor": "Castanho-avermelhado / alaranjado (cor de ferrugem)",
+      "solubilidadeAgua": "Praticamente insolúvel em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Não se dissocia significativamente em água pura; forma suspensões coloidais",
+      "caraterAcidoBasico": "Base fraca (levemente anfótera em meios muito alcalinos)",
+      "condutividadeEletrica": "Não conduz eletricidade no estado sólido nem em suspensão neutra",
+      "reacoesCaracteristicas": "Dissolve-se em ácidos fortes formando sais de ferro(III); ao aquecer ou desidratar converte-se em óxido de ferro(III) (Fe₂O₃)"
+    },
+    "usoPrincipal": "Tratamento de água (remoção de arsênio e fosfatos) e pigmentação mineral (ocre)",
+    "usosEspecificos": [
+      "Meio filtrante adsorvente para remoção de arsênio e metais pesados em água potável",
+      "Fabricação de pigmentos minerais amarelos e ocres para tintas e cosméticos"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 73964: Hidróxido de ferro(III) (Fe(OH)3). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/73964. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/73964"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Hidróxido de ferro(III) (Fe(OH)3). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=Fe(OH)3&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=Fe(OH)3&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1179,7 +1593,8 @@
           "responsavel": "Coordenação do Prédio 1",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G03-P5.jpg"
       },
       {
         "codigo": "INF-G08-P1",
@@ -1192,7 +1607,38 @@
           "responsavel": "Direção do Campus",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G08-P1.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Líquido oleoso e denso (a 25 °C)",
+      "cor": "Incolor (quando puro) a levemente amarelado (grau industrial)",
+      "solubilidadeAgua": "Totalmente miscível em água com intensa liberação de calor (reação fortemente exotérmica)"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Ioniza-se fortemente em duas etapas liberando íons H⁺ e SO₄²⁻",
+      "caraterAcidoBasico": "Ácido forte (diprótico)",
+      "condutividadeEletrica": "Excelente condutor de eletricidade em solução aquosa (eletrólito forte)",
+      "reacoesCaracteristicas": "Reage vigorosamente com bases (neutralização), carbonatos e metais; atua como poderoso agente desidratante e oxidante"
+    },
+    "usoPrincipal": "Fabricação de fertilizantes fosfatados (superfosfato e sulfato de amônio) e indústria química de base",
+    "usosEspecificos": [
+      "Refino de petróleo para remoção de impurezas em combustíveis",
+      "Decapagem ácida de chapas de aço antes da galvanização na siderurgia"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 1118: Ácido sulfúrico (H2SO4). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/1118. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1118"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Ácido sulfúrico (H2SO4). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=H2SO4&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=H2SO4&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1263,7 +1709,38 @@
           "responsavel": "Coordenação do Prédio 6",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G04-P1.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido cristalino em pó fino",
+      "cor": "Branco",
+      "solubilidadeAgua": "Solúvel em água (~96 g/L a 20 °C)"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Dissocia-se em Na⁺ e HCO₃⁻, sofrendo leve hidrólise básica",
+      "caraterAcidoBasico": "Sal básico / anfótero (pH ≈ 8,3 em solução)",
+      "condutividadeEletrica": "Conduz eletricidade em solução aquosa (eletrólito forte)",
+      "reacoesCaracteristicas": "Reage com ácidos liberando CO₂ com efervescência; decompõe-se acima de 80 °C em Na₂CO₃, H₂O e CO₂"
+    },
+    "usoPrincipal": "Fermento químico na panificação, antiácido estomacal e extintores de incêndio classe B/C",
+    "usosEspecificos": [
+      "Jateamento suave (soda blasting) para limpeza de motores e restauração de monumentos",
+      "Controle do pH ruminal na nutrição de gado leiteiro na agropecuária"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 516892: Hidrogenocarbonato de sódio (Bicarbonato de sódio) (NaHCO3). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/516892. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/516892"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Hidrogenocarbonato de sódio (Bicarbonato de sódio) (NaHCO3). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=NaHCO3&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=NaHCO3&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1334,7 +1811,38 @@
           "responsavel": "Coordenação do Prédio 6",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G04-P4.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Líquido (solução aquosa de gás amônia, NH₃)",
+      "cor": "Incolor",
+      "solubilidadeAgua": "Completamente solúvel/miscível em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Equilíbrio parcial entre amônia dissolvida e íons (NH₃ + H₂O ⇌ NH₄⁺ + OH⁻)",
+      "caraterAcidoBasico": "Base fraca e volátil",
+      "condutividadeEletrica": "Conduz eletricidade fracamente (eletrólito fraco)",
+      "reacoesCaracteristicas": "Neutraliza ácidos formando sais de amônio; libera gás amônia de odor pungente e forma gases tóxicos (cloraminas) se misturado com hipoclorito"
+    },
+    "usoPrincipal": "Produção de fertilizantes nitrogenados, produtos de limpeza desengordurantes e indústria têxtil",
+    "usosEspecificos": [
+      "Regulador de pH e agente de abertura das cutículas em tinturas capilares",
+      "Processamento da borracha natural (látex) para impedir coagulação prematura"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 14923: Hidróxido de amônio (NH4OH). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/14923. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/14923"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Hidróxido de amônio (NH4OH). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=NH4OH&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=NH4OH&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1404,7 +1912,38 @@
           "responsavel": "Responsável pelo Laboratório de Informática",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G06-P2.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido cristalino em pó (ou filme fino transparente quando dopado com estanho — ITO)",
+      "cor": "Amarelo-claro em pó; incolor e transparente em filmes nanométricos",
+      "solubilidadeAgua": "Insolúvel em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Inerte em água",
+      "caraterAcidoBasico": "Óxido anfótero",
+      "condutividadeEletrica": "Semicondutor tipo n; combinado ao SnO₂ (ITO) torna-se excelente condutor elétrico transparente",
+      "reacoesCaracteristicas": "Dissolve-se em ácidos minerais fortes; altera sua condutividade na presença de gases oxidantes (usado em sensores)"
+    },
+    "usoPrincipal": "Eletrodos condutores transparentes (ITO) em telas touchscreen, OLED, LCD e painéis solares",
+    "usosEspecificos": [
+      "Revestimento antiembaçante e antiestático em para-brisas de aeronaves e vidros arquitetônicos",
+      "Sensores eletrônicos de alta sensibilidade para detectar vazamentos de gases tóxicos (NO₂ e ozônio)"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 159384: Óxido de índio(III) (In2O3). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/159384. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/159384"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Óxido de índio(III) (In2O3). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=In2O3&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=In2O3&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1473,7 +2012,38 @@
           "responsavel": "Responsável pelo Laboratório de Informática",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G06-P3.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido cristalino cerâmico (estrutura perovskita)",
+      "cor": "Branco a cinza-claro",
+      "solubilidadeAgua": "Insolúvel em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Quimicamente inerte em água",
+      "caraterAcidoBasico": "Óxido misto / sal cerâmico neutro e estável",
+      "condutividadeEletrica": "Isolante elétrico de altíssima constante dielétrica (armazena carga elétrica)",
+      "reacoesCaracteristicas": "Apresenta propriedades ferroelétricas e piezoelétricas (gera tensão elétrica sob pressão mecânica); atacado apenas por ácidos fortes concentrados"
+    },
+    "usoPrincipal": "Indústria eletrônica de capacitores cerâmicos multicamadas (MLCC) e sensores piezoelétricos",
+    "usosEspecificos": [
+      "Transdutores de ultrassom médico e sonares subaquáticos (efeito piezoelétrico)",
+      "Termistores PTC usados como proteção contra superaquecimento em motores e aquecedores"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 6101006: Titanato de bário (BaTiO3). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/6101006. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6101006"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Titanato de bário (BaTiO3). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=BaTiO3&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=BaTiO3&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1543,7 +2113,38 @@
           "responsavel": "Responsável pelo Laboratório de Informática",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G06-P4.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido mineral ou gás (conforme o tipo de ligação)",
+      "cor": "Branco, colorido ou incolor",
+      "solubilidadeAgua": "Geralmente insolúvel ou reativo em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Pode permanecer inerte ou reagir formando ácidos/bases conforme o caráter",
+      "caraterAcidoBasico": "Óxido básico, ácido, anfótero ou neutro",
+      "condutividadeEletrica": "Isolante ou semicondutor no estado sólido",
+      "reacoesCaracteristicas": "Reage com ácidos ou bases fortes formando sal e água; participa de processos industriais de redução ou pigmentação"
+    },
+    "usoPrincipal": "Fabricação de materiais, pigmentos, cerâmicas, vidros e componentes tecnológicos",
+    "usosEspecificos": [
+      "Produção de revestimentos cerâmicos, pigmentos minerais e materiais estruturais",
+      "Aplicação em processos metalúrgicos, ópticos ou eletrônicos industriais"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 11073337: Trióxido de diboro (Óxido de boro) (B2O3). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/11073337. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/11073337"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Trióxido de diboro (Óxido de boro) (B2O3). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=B2O3&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=B2O3&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1618,7 +2219,8 @@
           "responsavel": "Direção do Campus",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G07-P1.jpg"
       },
       {
         "codigo": "INF-G08-P2",
@@ -1631,7 +2233,38 @@
           "responsavel": "Direção do Campus",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G08-P2.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Gasoso (a 25 °C e 1 atm); sólido como gelo-seco abaixo de -78,5 °C",
+      "cor": "Incolor",
+      "solubilidadeAgua": "Moderadamente solúvel em água (~1,45 g/L a 25 °C; aumenta sob pressão)"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Reage parcialmente com a água formando ácido carbônico (CO₂ + H₂O ⇌ H₂CO₃)",
+      "caraterAcidoBasico": "Óxido ácido (anidrido carbônico)",
+      "condutividadeEletrica": "Não conduz como gás; a solução aquosa conduz fracamente pelos íons H⁺ e HCO₃⁻",
+      "reacoesCaracteristicas": "Neutraliza bases formando carbonatos (CO₂ + Ca(OH)₂ → CaCO₃ + H₂O); é consumido na fotossíntese vegetal"
+    },
+    "usoPrincipal": "Gaseificação de bebidas, refrigeração criogênica (gelo-seco) e combate a incêndios",
+    "usosEspecificos": [
+      "Gás de proteção em soldagem industrial (processos MIG/MAG)",
+      "Extração supercrítica de cafeína na produção de café descafeinado"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 280: Dióxido de carbono (CO2). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/280. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/280"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Dióxido de carbono (CO2). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=CO2&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=CO2&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1702,7 +2335,38 @@
           "responsavel": "Direção do Campus",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G07-P2.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Líquido ou sólido solúvel em solução aquosa",
+      "cor": "Incolor ou branco",
+      "solubilidadeAgua": "Solúvel em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Sofre ionização liberando cátions H⁺ (H₃O⁺)",
+      "caraterAcidoBasico": "Ácido (pH < 7)",
+      "condutividadeEletrica": "Conduz eletricidade em solução aquosa",
+      "reacoesCaracteristicas": "Reage com bases em neutralização formando sal e água; reage com carbonatos liberando CO₂"
+    },
+    "usoPrincipal": "Processos químicos industriais, controle de pH e formulações cotidianas",
+    "usosEspecificos": [
+      "Ajuste e controle de pH em processos laboratoriais e industriais",
+      "Síntese de sais inorgânicos e compostos químicos derivados"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 971: Ácido etanodioico (Ácido oxálico) (H2C2O4). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/971. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/971"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Ácido etanodioico (Ácido oxálico) (H2C2O4). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=H2C2O4&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=H2C2O4&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1772,7 +2436,38 @@
           "responsavel": "Direção do Campus",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G07-P3.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Líquido ou sólido solúvel em solução aquosa",
+      "cor": "Incolor ou branco",
+      "solubilidadeAgua": "Solúvel em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Sofre ionização liberando cátions H⁺ (H₃O⁺)",
+      "caraterAcidoBasico": "Ácido (pH < 7)",
+      "condutividadeEletrica": "Conduz eletricidade em solução aquosa",
+      "reacoesCaracteristicas": "Reage com bases em neutralização formando sal e água; reage com carbonatos liberando CO₂"
+    },
+    "usoPrincipal": "Processos químicos industriais, controle de pH e formulações cotidianas",
+    "usosEspecificos": [
+      "Ajuste e controle de pH em processos laboratoriais e industriais",
+      "Síntese de sais inorgânicos e compostos químicos derivados"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 525: Ácido 2-hidroxibutanodioico (Ácido málico) (C4H6O5). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/525. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/525"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Ácido 2-hidroxibutanodioico (Ácido málico) (C4H6O5). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=C4H6O5&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=C4H6O5&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1843,7 +2538,38 @@
           "responsavel": "Direção do Campus",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G07-P4.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido cristalino granular (a 25 °C)",
+      "cor": "Branco / incolor translúcido",
+      "solubilidadeAgua": "Muito solúvel em água (~590 g/L a 20 °C)"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Ioniza-se parcialmente em até três etapas liberando íons H⁺",
+      "caraterAcidoBasico": "Ácido fraco (triprótico)",
+      "condutividadeEletrica": "Conduz eletricidade fracamente em solução aquosa",
+      "reacoesCaracteristicas": "Neutraliza bases formando citratos; atua como agente quelante de íons metálicos (Ca²⁺, Mg²⁺) e efervesce com NaHCO₃"
+    },
+    "usoPrincipal": "Acidulante, antioxidante e conservante na indústria de alimentos, bebidas e fármacos",
+    "usosEspecificos": [
+      "Fabricação de comprimidos efervescentes em combinação com bicarbonato de sódio",
+      "Agente quelante em detergentes ecológicos para amaciar água dura"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 311: Ácido 2-hidroxipropano-1,2,3-tricarboxílico (Ácido cítrico) (C6H8O7). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/311. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/311"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Ácido 2-hidroxipropano-1,2,3-tricarboxílico (Ácido cítrico) (C6H8O7). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=C6H8O7&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=C6H8O7&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1915,7 +2641,38 @@
           "responsavel": "Direção do Campus",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G08-P4.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido mineral ou em pó (hematita)",
+      "cor": "Vermelho-tijolo a castanho-alaranjado",
+      "solubilidadeAgua": "Insolúvel em água"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Não reage com água pura",
+      "caraterAcidoBasico": "Óxido básico (fracamente anfótero)",
+      "condutividadeEletrica": "Semicondutor / fraco condutor elétrico no estado sólido",
+      "reacoesCaracteristicas": "Reduzido por monóxido de carbono em altos-fornos para produzir ferro-gusa e aço (Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂); dissolve-se em ácidos fortes"
+    },
+    "usoPrincipal": "Principal minério da siderurgia brasileira (hematita) para produção de ferro e aço",
+    "usosEspecificos": [
+      "Pigmento vermelho mineral em tintas anticorrosivas, pisos cerâmicos e maquiagens",
+      "Pó abrasivo fino (rouge de joalheiro) para polimento de lentes ópticas e metais"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 518696: Óxido de ferro(III) (Fe2O3). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/518696. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/518696"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Óxido de ferro(III) (Fe2O3). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=Fe2O3&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=Fe2O3&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   },
@@ -1987,7 +2744,38 @@
           "responsavel": "Professor(a) de Educação Física",
           "data": "2026-11-27",
           "aprovada": true
-        }
+        },
+        "fotoPlaquinha": "/assets/img/plaquinhas/INF-G09-P2.jpg"
+      }
+    ],
+    "caracteristicasFisicas": {
+      "estadoFisico": "Sólido cristalino de alta densidade (4,5 g/cm³)",
+      "cor": "Branco",
+      "solubilidadeAgua": "Praticamente insolúvel em água (0,0024 g/L) e em ácidos diluídos"
+    },
+    "caracteristicasQuimicas": {
+      "comportamentoAgua": "Não se dissolve nem se dissocia significativamente (o que evita a toxicidade do íon Ba²⁺)",
+      "caraterAcidoBasico": "Sal neutro e quimicamente inerte",
+      "condutividadeEletrica": "Isolante elétrico no estado sólido e praticamente sem condução em água",
+      "reacoesCaracteristicas": "Alta estabilidade química; absorve fortemente raios X devido ao alto número atômico do bário"
+    },
+    "usoPrincipal": "Lama de perfuração de poços de petróleo (baritina), exames de contraste radiológico e tintas",
+    "usosEspecificos": [
+      "Meio de contraste radiológico oral/retal para visualizar esôfago, estômago e intestino em raios X",
+      "Aditivo de alta densidade em fluidos de perfuração de poços de petróleo para conter pressão"
+    ],
+    "fontesAbnt": [
+      {
+        "texto": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Summary for CID 24414: Sulfato de bário (BaSO4). Disponível em: https://pubchem.ncbi.nlm.nih.gov/compound/24414. Acesso em: 29 nov. 2026.",
+        "url": "https://pubchem.ncbi.nlm.nih.gov/compound/24414"
+      },
+      {
+        "texto": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). NIST Chemistry WebBook — Sulfato de bário (BaSO4). Disponível em: https://webbook.nist.gov/cgi/cbook.cgi?Formula=BaSO4&NoIon=on&Units=SI. Acesso em: 29 nov. 2026.",
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?Formula=BaSO4&NoIon=on&Units=SI"
+      },
+      {
+        "texto": "ATKINS, Peter; JONES, Loretta. Princípios de Química: questionando a vida moderna e o meio ambiente. 5. ed. Porto Alegre: Bookman, 2012.",
+        "url": ""
       }
     ]
   }

@@ -68,7 +68,7 @@
       '<div class="atq-nav-wrap">' +
         '<a href="/" class="atq-brand">' +
           '<span class="atq-brand-icon">⚗️</span>' +
-          '<span class="atq-brand-txt"><strong>AQUI TEM QUÍMICA!</strong><small>1º INF · CEFET-MG Divinópolis</small></span>' +
+          '<span class="atq-brand-txt"><strong>AQUI TEM QUÍMICA!</strong><small>1º Ano de Informática · UFCIMG — Escola de Aplicação, Divinópolis (MG)</small></span>' +
         '</a>' +
         '<nav class="atq-nav-links" id="atq-nav-menu" aria-label="Navegação principal">' + linksHtml + '</nav>' +
         '<div class="atq-nav-actions">' +

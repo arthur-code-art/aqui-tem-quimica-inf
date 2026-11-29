@@ -8,7 +8,7 @@
     'Óxido': { hex: '#d97706', num: 0xf59e0b, bg: 'rgba(245,158,11,0.16)' }
   };
 
-  // Posicoes 3D alinhadas exatamente a foto aerea do CEFET-MG Campus V
+  // Posicoes 3D alinhadas exatamente a foto aerea do UFCIMG — Escola de Aplicação
   var ZONAS_3D = {
     'Portaria':                   { x: -6,  z: 36,  w: 18, d: 6,  h: 6.2, icone: '🚪' },
     'Estacionamentos':            { x: -24, z: 20,  w: 14, d: 14, h: 2.2, icone: '🚗' },
@@ -263,16 +263,16 @@
       ctx.lineWidth = 6;
       ctx.strokeRect(10, 10, w - 20, h - 20);
 
-      // Letreiro azul institucional CEFET-MG CAMPUS V DIVINOPOLIS
+      // Letreiro azul institucional UFCIMG — Escola de Aplicação DIVINOPOLIS
       ctx.fillStyle = '#183a6d';
       ctx.font = '900 84px "Plus Jakarta Sans", Arial, sans-serif';
       ctx.textBaseline = 'middle';
-      ctx.fillText('CEFET-MG', 135, 134);
+      ctx.fillText('UFCIMG', 145, 134);
 
       ctx.font = '800 36px "Plus Jakarta Sans", Arial, sans-serif';
-      ctx.fillText('CAMPUS V', 610, 112);
+      ctx.fillText('ESCOLA DE APLICAÇÃO', 515, 112);
       ctx.font = '700 30px "Plus Jakarta Sans", Arial, sans-serif';
-      ctx.fillText('DIVINÓPOLIS', 610, 156);
+      ctx.fillText('DIVINÓPOLIS (MG)', 515, 156);
     }, 1, 1);
   }
 
@@ -340,7 +340,7 @@
     }, 1, 1);
   }
 
-  // ==================== CONSTRUTOR 3D REALISTA DO CEFET-MG CAMPUS V ====================
+  // ==================== CONSTRUTOR 3D REALISTA DO UFCIMG — Escola de Aplicação ====================
   function mat(color, rough, metal, extra) {
     return new THREE.MeshStandardMaterial(Object.assign({
       color: color, roughness: rough != null ? rough : 0.78, metalness: metal != null ? metal : 0.05
@@ -519,7 +519,7 @@
     parent.add(haste);
   }
 
-  // Bloco longo fiel do CEFET (Predio 1 e Predio Superior)
+  // Bloco longo fiel da UFCIMG — Escola de Aplicação (Predio 1 e Predio Superior)
   function criarBlocoCefet(x, z, rotY, comp, larg, texParede, texTerra, texSolar, texTeto) {
     var g = new THREE.Group();
     var parede = mat(0xffffff, 0.76, 0.04, { map: texParede });
@@ -631,7 +631,7 @@
       scene.add(pl);
     });
 
-    // 3. PORTARIA (G05) — Portico CEFET-MG Campus V com letreiro real
+    // 3. PORTARIA (G05) — Portico UFCIMG — Escola de Aplicação com letreiro real
     var gPort = new THREE.Group();
     var mVigaLat = mat(0xa8b4c0, 0.68, 0.10);
     var mVigaFrente = mat(0xffffff, 0.65, 0.10, { map: tPortaria });
@@ -1142,7 +1142,7 @@
     loop();
   }
 
-  // ==================== MAPA SATELITE 2D REAL (CEFET-MG CAMPUS V) ====================
+  // ==================== MAPA SATELITE 2D REAL (UFCIMG — Escola de Aplicação) ====================
   function init2D() {
     if (map2d || !window.L) return;
     map2d = L.map('mapa-2d-canvas', { zoomControl: true, maxZoom: 20 }).setView(CEFET_CENTER, 18);

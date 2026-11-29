@@ -287,3 +287,43 @@
   window.addEventListener('atq-tema-mudou', function () { agendarAuditoria(60); });
 })();
 /* ATQ_CONTRASTE_JS_FIM */
+
+/* ATQ_PH_CASE_INICIO */
+(function () {
+  function corrigirPhMaiusculo() {
+    if (!document.body) return;
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+    var alvos = [];
+    var n;
+    while ((n = walker.nextNode())) {
+      if (!n.nodeValue || !/\bp[hH]\b|\bPH\b/.test(n.nodeValue)) continue;
+      var pai = n.parentElement;
+      if (!pai || pai.classList.contains('atq-ph-case')) continue;
+      if (/^(SCRIPT|STYLE|TEXTAREA|INPUT|CODE|PRE)$/.test(pai.tagName)) continue;
+      var tt = window.getComputedStyle(pai).textTransform;
+      if (tt === 'uppercase' || /\bPH\b/.test(n.nodeValue)) alvos.push(n);
+    }
+    alvos.forEach(function (node) {
+      var frag = document.createDocumentFragment();
+      var partes = node.nodeValue.split(/(\b(?:pH|PH|Ph)\b)/g);
+      partes.forEach(function (p) {
+        if (/^(?:pH|PH|Ph)$/.test(p)) {
+          var sp = document.createElement('span');
+          sp.className = 'atq-ph-case';
+          sp.textContent = 'pH';
+          frag.appendChild(sp);
+        } else if (p) {
+          frag.appendChild(document.createTextNode(p));
+        }
+      });
+      if (node.parentNode) node.parentNode.replaceChild(frag, node);
+    });
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    corrigirPhMaiusculo();
+    setTimeout(corrigirPhMaiusculo, 700);
+    setTimeout(corrigirPhMaiusculo, 1800);
+  });
+})();
+/* ATQ_PH_CASE_FIM */
+

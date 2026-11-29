@@ -607,3 +607,6 @@ textarea::placeholder {
   color: #6b5d4d !important;
 }
 /* ATQ_CONTRASTE_CLARO_FIM */
+
+
+.atq-ph-case { text-transform: none !important; font-variant: normal !important; }

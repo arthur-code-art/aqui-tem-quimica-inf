@@ -79,7 +79,7 @@
     sec.className = 'atq-mob-only';
     sec.innerHTML =
       '<div class="mh-top">' +
-        '<div class="mh-kicker">CEFET-MG Divinópolis · 1º INF</div>' +
+        '<div class="mh-kicker">UFCIMG — Escola de Aplicação, Divinópolis (MG) · 1º INF</div>' +
         '<h1 class="mh-title">A Química no Campus</h1>' +
         '<p class="mh-sub">Escaneie as 38 plaquinhas nas 9 zonas da escola e complete seu Passaporte.</p>' +
       '</div>' +
@@ -107,7 +107,7 @@
         '<a href="/plaquinhas" class="mh-tile"><span class="mh-tile-ic">🧪</span><strong>Plaquinhas</strong><span>Ver todas as 38</span></a>' +
         '<a href="/mapa" class="mh-tile"><span class="mh-tile-ic">🧭</span><strong>Mapa &amp; GPS</strong><span>3D e rota a pé</span></a>' +
         '<a href="/classes" class="mh-tile"><span class="mh-tile-ic">📚</span><strong>4 Classes</strong><span>Ácido, Base, Sal, Óxido</span></a>' +
-        '<a href="/tabela" class="mh-tile"><span class="mh-tile-ic">⚛️</span><strong>Tabela &amp; Massa</strong><span>Elementos do CEFET</span></a>' +
+        '<a href="/tabela" class="mh-tile"><span class="mh-tile-ic">⚛️</span><strong>Tabela &amp; Massa</strong><span>Elementos da UFCIMG — Escola de Aplicação</span></a>' +
       '</div>' +
 
       '<div class="mh-quick-row">' +

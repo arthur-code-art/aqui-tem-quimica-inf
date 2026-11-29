@@ -53,7 +53,7 @@
         '<div>' +
           '<div class="atq-cat-kicker">ACERVO DIGITAL · PADRÃO INF-GXX-PX</div>' +
           '<h2 class="atq-cat-title">Catálogo Interativo de Plaquinhas</h2>' +
-          '<p class="atq-cat-sub">25 substâncias e 38 plaquinhas nas 9 zonas do CEFET — clique para abrir, filtrar ou traçar rota GPS.</p>' +
+          '<p class="atq-cat-sub">25 substâncias e 38 plaquinhas nas 9 zonas da UFCIMG — Escola de Aplicação — clique para abrir, filtrar ou traçar rota GPS.</p>' +
         '</div>' +
         '<span class="atq-cat-pill" id="atq-cat-pill">Abrir Catálogo ▾</span>' +
       '</button>' +

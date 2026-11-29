@@ -45,7 +45,7 @@
 
     box.innerHTML =
       '<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid rgba(200,162,77,0.28);">' +
-        '<div><strong style="font-size:15px;">🎧 Áudio &amp; Navegação GPS</strong><div style="font-size:12px;opacity:0.82;">Ouça a ficha em voz alta ou abra o GPS para chegar até este ponto no CEFET.</div></div>' +
+        '<div><strong style="font-size:15px;">🎧 Áudio &amp; Navegação GPS</strong><div style="font-size:12px;opacity:0.82;">Ouça a ficha em voz alta ou abra o GPS para chegar até este ponto na UFCIMG — Escola de Aplicação.</div></div>' +
         '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
           '<button type="button" id="atq-falar-btn" class="btn btn-primary" style="border-radius:999px;padding:9px 16px;font-size:13px;font-weight:700;cursor:pointer;">🔊 Ouvir ficha</button>' +
           '<a href="/mapa?guiar=' + encodeURIComponent(codAtual) + '" class="btn" style="border-radius:999px;padding:9px 15px;font-size:13px;text-decoration:none;">🧭 GPS no Mapa</a>' +

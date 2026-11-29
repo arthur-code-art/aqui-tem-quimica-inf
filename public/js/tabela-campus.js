@@ -141,7 +141,7 @@
           '</div>' +
           '<div>' +
             '<h3 style="margin:0;font-size:22px;">' + el.nome + ' (' + el.sym + ')</h3>' +
-            '<div style="font-size:13px;opacity:0.85;">Número atômico: <strong>' + el.z + '</strong> • Massa atômica: <strong>' + el.massa + ' u</strong> • Presente em <strong>' + subs.length + '</strong> substância(s) do CEFET</div>' +
+            '<div style="font-size:13px;opacity:0.85;">Número atômico: <strong>' + el.z + '</strong> • Massa atômica: <strong>' + el.massa + ' u</strong> • Presente em <strong>' + subs.length + '</strong> substância(s) da UFCIMG — Escola de Aplicação</div>' +
           '</div>' +
         '</div>' +
         '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;">' + cards + '</div>';

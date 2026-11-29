@@ -140,8 +140,8 @@
     historico = [];
     codigoAtual = detectarCodigoAtual();
     var intro = codigoAtual
-      ? 'Olá! Vejo que você está na plaquinha **' + codigoAtual + '**. Pergunte sobre esta substância, outras plaquinhas do CEFET ou qualquer outro tema!'
-      : 'Olá! Sou o **QuímicoBot IA** 🧪. Pergunte sobre as **38 plaquinhas** do CEFET-MG, Química ou qualquer assunto!';
+      ? 'Olá! Vejo que você está na plaquinha **' + codigoAtual + '**. Pergunte sobre esta substância, outras plaquinhas da UFCIMG — Escola de Aplicação ou qualquer outro tema!'
+      : 'Olá! Sou o **QuímicoBot IA** 🧪. Pergunte sobre as **38 plaquinhas** do UFCIMG — Escola de Aplicação, Química ou qualquer assunto!';
     addMsg('bot', intro, 'Online');
   }
 

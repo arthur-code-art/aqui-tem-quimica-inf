@@ -53,6 +53,49 @@
     }
       [data-tema="claro"] #gps-nav-bar{background:#ffffff!important;color:#1f1a14!important;border-color:#b8860b!important;}
     [data-tema="claro"] #gps-nav-bar div{color:#1f1a14!important;}
+  
+/* ATQ_GENIALLY_SAT_CSS_INICIO */
+    .genially-toolbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; padding: 12px 14px; border-bottom: 1px solid rgba(200,162,77,0.28);
+      background: rgba(18, 9, 34, 0.72);
+    }
+    [data-tema="claro"] .genially-toolbar { background: #faf3e3; border-bottom-color: rgba(184,134,11,0.34); }
+    .genially-stage {
+      position: relative; width: 100%; height: min(72vh, 660px); min-height: 440px;
+      background: #0d0718; overflow: hidden;
+    }
+    .genially-stage:fullscreen { width: 100vw; height: 100vh; max-height: none; }
+    .genially-frame {
+      position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block;
+    }
+    .atq-sat-pin-wrap { background: transparent !important; border: 0 !important; }
+    .atq-sat-pin {
+      position: relative; display: inline-flex; align-items: center; gap: 5px;
+      padding: 3px 8px; border-radius: 999px; background: #140b24; color: #ffffff;
+      border: 2px solid var(--pcor, #f5d37a); font: 800 10.5px "Plus Jakarta Sans", system-ui, sans-serif;
+      white-space: nowrap; box-shadow: 0 4px 12px rgba(0,0,0,0.52);
+      transform: translate(-50%, calc(-100% - 8px)); cursor: pointer;
+    }
+    .atq-sat-pin.drag-on {
+      border-color: #f5d37a !important; box-shadow: 0 0 0 3px rgba(245,211,122,0.45), 0 6px 16px rgba(0,0,0,0.65);
+      cursor: grab;
+    }
+    .atq-sat-pin-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--pcor, #f5d37a); flex-shrink: 0; }
+    .atq-sat-pin::after {
+      content: ""; position: absolute; left: 50%; bottom: -8px; transform: translateX(-50%);
+      width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent;
+      border-top: 8px solid var(--pcor, #f5d37a);
+    }
+    .atq-sat-pin-anchor {
+      position: absolute; left: 0; top: 0; width: 8px; height: 8px; border-radius: 50%;
+      background: var(--pcor, #f5d37a); border: 2px solid #ffffff;
+      transform: translate(-50%, -50%); box-shadow: 0 0 6px rgba(0,0,0,0.75);
+    }
+    @media (max-width: 720px) {
+      .genially-stage { height: 64vh; min-height: 360px; }
+    }
+/* ATQ_GENIALLY_SAT_CSS_FIM */
   </style>
   <link rel="stylesheet" href="/css/mobile-app.css?v=4">  <meta name="robots" content="noai, noimageai">
   <link rel="manifest" href="/manifest.json">
@@ -183,6 +226,7 @@
   <main>
     <div class="toolbar">
       <div class="grupo">
+        <button type="button" id="tab-genially" class="btn ativo">🗺️ Mapa Interativo</button>
         <button type="button" id="tab-3d" class="btn ativo">🏛️ Maquete 3D da UFCIMG — Escola de Aplicação</button>
         <button type="button" id="tab-2d" class="btn">🛰️ Satélite GPS Real</button>
         <button type="button" id="btn-modo-coord" class="btn">📍 Calibrar GPS</button>
@@ -227,7 +271,31 @@
       </div>
     </div>
     <div class="viewport-card">
-      <div id="painel-3d">
+      <section id="painel-genially" class="card" style="padding:0;overflow:hidden;border-radius:18px;margin-bottom:16px;">
+      <div class="genially-toolbar">
+        <div>
+          <strong style="font-size:14px;">🗺️ Mapa Interativo do Campus (Genially)</strong>
+          <div style="font-size:12px;opacity:0.82;">Clique nos pontos do mapa para explorar o campus. Use as abas acima para Maquete 3D ou Satélite GPS.</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" id="btn-genially-full" class="btn btn-primary" style="padding:6px 12px;font-size:12px;">⛶ Tela Cheia</button>
+          <a href="https://view.genially.com/6b0b24c90304a14cd3ffadf1" target="_blank" rel="noopener" class="btn" style="padding:6px 11px;font-size:12px;text-decoration:none;">↗ Abrir em nova aba</a>
+        </div>
+      </div>
+      <div class="genially-stage" id="genially-stage">
+        <iframe
+          id="genially-iframe"
+          class="genially-frame"
+          title="Mapa Interativo do Campus — AQUI TEM QUÍMICA!"
+          src="https://view.genially.com/6b0b24c90304a14cd3ffadf1"
+          allowfullscreen="true"
+          allow="fullscreen; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          scrolling="yes"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </section><!-- FIM_PAINEL_GENIALLY -->
+    <div id="painel-3d">
         <div id="canvas-3d-wrap">
           <div class="hud-3d">
             <button type="button" id="btn-tour" class="btn">🎬 Tour 3D</button>
@@ -276,7 +344,7 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="/js/mapa-pro.js?v=9" defer></script>
+  <script src="/js/mapa-pro.js?v=10" defer></script>
   <script src="/js/efeitos-editorial.js?v=8" defer></script>
   <script src="/js/progresso.js?v=6" defer></script>
   <script src="/js/scanner-qr.js?v=3" defer></script>

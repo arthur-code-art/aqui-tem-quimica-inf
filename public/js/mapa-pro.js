@@ -23,7 +23,7 @@
 
   var state = {
     raw: [], plaquinhas: [], filtradas: [],
-    tab: '3d', classe: 'Todas', zona: 'Todas', busca: '',
+    tab: 'genially', classe: 'Todas', zona: 'Todas', busca: '',
     noite: false,
     tour: false, modoCoord: false, usandoSat: true
   };
@@ -41,7 +41,7 @@
     drag: false, pan: false, lx: 0, ly: 0, dx0: 0, dy0: 0, pinch: 0
   };
 
-  var map2d = null, markers2d = null, tileSat = null, tileRua = null, userMarker = null;
+  var map2d = null, markers2d = null, spiderLines2d = null, tileSat = null, tileRua = null, userMarker = null, iniciou3d = false;
   var gpsWatchId = null, gpsLinha = null, gpsAlvoCircle = null, gpsPrimeiroAjuste = true;
 
   function corClasse(c) { return CORES[c] || { hex: '#d4a024', num: 0xd4a024, bg: 'rgba(212,160,36,0.16)' }; }
@@ -1145,15 +1145,16 @@
   // ==================== MAPA SATELITE 2D REAL (UFCIMG — Escola de Aplicação) ====================
   function init2D() {
     if (map2d || !window.L) return;
-    map2d = L.map('mapa-2d-canvas', { zoomControl: true, maxZoom: 20 }).setView(CEFET_CENTER, 18);
+    map2d = L.map('mapa-2d-canvas', { zoomControl: true, maxZoom: 21 }).setView(CEFET_CENTER, 18);
 
     tileSat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
-      maxZoom: 20, attribution: 'Satélite © Esri'
+      maxNativeZoom: 18, maxZoom: 21, attribution: 'Satélite © Esri'
     });
     tileRua = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 20, attribution: '© OpenStreetMap'
+      maxNativeZoom: 19, maxZoom: 21, attribution: '© OpenStreetMap'
     });
     tileSat.addTo(map2d);
+    spiderLines2d = L.layerGroup().addTo(map2d);
     markers2d = L.layerGroup().addTo(map2d);
 
     map2d.on('click', function (ev) {
@@ -1165,12 +1166,7 @@
       var lng = Number(ev.latlng.lng.toFixed(6));
       var item = state.plaquinhas.find(function (p) { return p.codigo === cod; });
       if (!item) return;
-      item.lat = lat; item.lng = lng;
-      state.raw.forEach(function (s) {
-        (s.ocorrencias || []).forEach(function (o) {
-          if (o.codigo === cod) { o.lat = lat; o.lng = lng; }
-        });
-      });
+      aplicarNovaCoordenada(item, lat, lng);
       var st = document.getElementById('coord-status');
       if (st) st.textContent = '✅ ' + cod + ' movida para: ' + lat + ', ' + lng;
       atualizarMarcadores2D();
@@ -1181,38 +1177,114 @@
     atualizarMarcadores2D();
   }
 
+  function aplicarNovaCoordenada(item, lat, lng) {
+    var chkZona = document.getElementById('coord-mover-zona');
+    var moverZona = chkZona && chkZona.checked;
+    var alvoCodigos = new Set();
+
+    if (moverZona) {
+      state.plaquinhas.forEach(function (p) {
+        if (p.zona === item.zona) {
+          p.lat = lat; p.lng = lng;
+          alvoCodigos.add(p.codigo);
+        }
+      });
+    } else {
+      item.lat = lat; item.lng = lng;
+      alvoCodigos.add(item.codigo);
+    }
+
+    state.raw.forEach(function (s) {
+      (s.ocorrencias || []).forEach(function (o) {
+        if (alvoCodigos.has(o.codigo)) { o.lat = lat; o.lng = lng; }
+      });
+    });
+
+    var st = document.getElementById('coord-status');
+    if (st) {
+      st.textContent = moverZona
+        ? '✅ Zona "' + item.zona + '" (' + alvoCodigos.size + ' plaquinhas) movida para: ' + lat + ', ' + lng
+        : '✅ ' + item.codigo + ' movida para: ' + lat + ', ' + lng;
+    }
+    atualizarMarcadores2D();
+  }
+
   function atualizarMarcadores2D() {
     if (!map2d || !markers2d) return;
     markers2d.clearLayers();
-    var usados = {};
+    if (spiderLines2d) spiderLines2d.clearLayers();
 
+    // Agrupar plaquinhas que dividem exatamente o mesmo ponto GPS
+    var grupos = {};
     state.filtradas.forEach(function (p) {
       var k = p.lat.toFixed(5) + ',' + p.lng.toFixed(5);
-      var rep = usados[k] || 0;
-      usados[k] = rep + 1;
-      var lat = p.lat + (rep > 0 ? Math.sin(rep * 1.4) * 0.00004 : 0);
-      var lng = p.lng + (rep > 0 ? Math.cos(rep * 1.4) * 0.00004 : 0);
-      var cor = corClasse(p.classe);
+      if (!grupos[k]) grupos[k] = [];
+      grupos[k].push(p);
+    });
 
-      var icon = L.divIcon({
-        className: 'pin-2d-atq',
-        html: '<div style="display:flex;align-items:center;gap:4px;background:#140b24;color:#fff;padding:3px 8px;border-radius:999px;border:2px solid ' + cor.hex + ';font:700 10px \'Plus Jakarta Sans\',sans-serif;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,0.45);"><span style="width:7px;height:7px;border-radius:50%;background:' + cor.hex + ';"></span>' + p.codigo.replace('INF-', '') + '</div>',
-        iconSize: [74, 22], iconAnchor: [37, 11]
+    Object.keys(grupos).forEach(function (k) {
+      var lista = grupos[k];
+      var total = lista.length;
+
+      lista.forEach(function (p, idx) {
+        var lat = p.lat;
+        var lng = p.lng;
+
+        // Dispersao circular simetrica (~3.5m) apenas quando ha varios pins no mesmo ponto
+        if (total > 1) {
+          var ang = (2 * Math.PI * idx) / total - Math.PI / 2;
+          var raioLat = 0.000034;
+          var raioLng = 0.000036;
+          lat = p.lat + Math.sin(ang) * raioLat;
+          lng = p.lng + Math.cos(ang) * raioLng;
+          if (spiderLines2d) {
+            L.polyline([[p.lat, p.lng], [lat, lng]], {
+              color: '#f5d37a', weight: 1.5, opacity: 0.72, dashArray: '3, 4'
+            }).addTo(spiderLines2d);
+          }
+        }
+
+        var cor = corClasse(p.classe);
+        var icon = L.divIcon({
+          className: 'atq-sat-pin-wrap',
+          html:
+            '<div style="--pcor:' + cor.hex + ';">' +
+              '<div class="atq-sat-pin ' + (state.modoCoord ? 'drag-on' : '') + '">' +
+                '<span class="atq-sat-pin-dot"></span>' +
+                '<span>' + p.codigo.replace('INF-', '') + '</span>' +
+              '</div>' +
+              '<span class="atq-sat-pin-anchor"></span>' +
+            '</div>',
+          iconSize: [0, 0],
+          iconAnchor: [0, 0]
+        });
+
+        var mk = L.marker([lat, lng], { icon: icon, draggable: Boolean(state.modoCoord) }).addTo(markers2d);
+
+        if (state.modoCoord) {
+          mk.on('dragend', function (ev) {
+            var ll = ev.target.getLatLng();
+            var nLat = Number(ll.lat.toFixed(6));
+            var nLng = Number(ll.lng.toFixed(6));
+            var sel = document.getElementById('coord-select');
+            if (sel) sel.value = p.codigo;
+            aplicarNovaCoordenada(p, nLat, nLng);
+          });
+        }
+
+        mk.bindPopup(
+          '<div style="font-family:\'Plus Jakarta Sans\',sans-serif;min-width:215px;color:#1f1a14;">' +
+            '<div style="font-size:11px;font-weight:800;color:' + cor.hex + ';">' + p.codigo + ' • ' + p.classe.toUpperCase() + '</div>' +
+            '<div style="font-size:15px;font-weight:800;margin:2px 0;">' + p.nomeIupac + ' (' + p.formulaHtml + ')</div>' +
+            '<div style="font-size:12px;color:#5c5040;margin-bottom:8px;">📍 ' + p.zona + ' — ' + p.localExato + '</div>' +
+            '<div style="display:flex;gap:6px;flex-wrap:wrap;">' +
+              '<a href="/plaquinha/' + encodeURIComponent(p.codigo) + '" style="display:inline-block;background:#b8860b;color:#fff;text-decoration:none;padding:6px 10px;border-radius:7px;font-size:12px;font-weight:700;">Ficha →</a>' +
+              '<a href="/mapa?guiar=' + encodeURIComponent(p.codigo) + '" style="display:inline-block;background:#1f1a14;color:#f5d37a;text-decoration:none;padding:6px 10px;border-radius:7px;font-size:12px;font-weight:700;">🧭 GPS</a>' +
+            '</div>' +
+          '</div>'
+        );
+        mk.on('click', function () { mostrarCardDetalhe(p); });
       });
-
-      var mk = L.marker([lat, lng], { icon: icon }).addTo(markers2d);
-      mk.bindPopup(
-        '<div style="font-family:\'Plus Jakarta Sans\',sans-serif;min-width:210px;color:#1f1a14;">' +
-          '<div style="font-size:11px;font-weight:800;color:' + cor.hex + ';">' + p.codigo + ' • ' + p.classe.toUpperCase() + '</div>' +
-          '<div style="font-size:15px;font-weight:800;margin:2px 0;">' + p.nomeIupac + ' (' + p.formulaHtml + ')</div>' +
-          '<div style="font-size:12px;color:#5c5040;margin-bottom:8px;">📍 ' + p.zona + ' — ' + p.localExato + '</div>' +
-          '<div style="display:flex;gap:6px;flex-wrap:wrap;">' +
-            '<a href="/plaquinha/' + encodeURIComponent(p.codigo) + '" style="display:inline-block;background:#b8860b;color:#fff;text-decoration:none;padding:6px 10px;border-radius:7px;font-size:12px;font-weight:700;">Ficha →</a>' +
-            '<a href="/mapa?guiar=' + encodeURIComponent(p.codigo) + '" style="display:inline-block;background:#1f1a14;color:#f5d37a;text-decoration:none;padding:6px 10px;border-radius:7px;font-size:12px;font-weight:700;">🧭 GPS</a>' +
-          '</div>' +
-        '</div>'
-      );
-      mk.on('click', function () { mostrarCardDetalhe(p); });
     });
   }
 
@@ -1340,18 +1412,47 @@
 
   function trocarAba(aba) {
     state.tab = aba;
-    var p3 = document.getElementById('painel-3d'), p2 = document.getElementById('painel-2d');
-    var t3 = document.getElementById('tab-3d'), t2 = document.getElementById('tab-2d');
+    var pg = document.getElementById('painel-genially');
+    var p3 = document.getElementById('painel-3d');
+    var p2 = document.getElementById('painel-2d');
+    var tg = document.getElementById('tab-genially');
+    var t3 = document.getElementById('tab-3d');
+    var t2 = document.getElementById('tab-2d');
+
+    if (pg) pg.style.display = aba === 'genially' ? 'block' : 'none';
     if (p3) p3.style.display = aba === '3d' ? 'block' : 'none';
     if (p2) p2.style.display = aba === '2d' ? 'block' : 'none';
+    if (tg) tg.classList.toggle('ativo', aba === 'genially');
     if (t3) t3.classList.toggle('ativo', aba === '3d');
     if (t2) t2.classList.toggle('ativo', aba === '2d');
 
+    if (aba !== '3d' && state.tour) alternarTour();
+
     if (aba === '3d') {
-      setTimeout(redimensionar3D, 60);
-    } else {
+      if (!iniciou3d) {
+        iniciou3d = true;
+        try { init3D(); } catch (e3d) { console.error(e3d); }
+        atualizarPins3D();
+      }
+      setTimeout(redimensionar3D, 70);
+    } else if (aba === '2d') {
       init2D();
-      setTimeout(function () { if (map2d) { map2d.invalidateSize(true); map2d.setView(CEFET_CENTER, 18); } }, 80);
+      setTimeout(function () {
+        if (!map2d) return;
+        map2d.invalidateSize(true);
+        atualizarMarcadores2D();
+        if (state.filtradas.length > 0) {
+          var pts = state.filtradas.map(function (p) { return [p.lat, p.lng]; });
+          var b = L.latLngBounds(pts);
+          if (b.isValid() && b.getNorthEast().distanceTo(b.getSouthWest()) > 15) {
+            map2d.fitBounds(b, { padding: [46, 46], maxZoom: 18 });
+          } else {
+            map2d.setView(CEFET_CENTER, 18);
+          }
+        } else {
+          map2d.setView(CEFET_CENTER, 18);
+        }
+      }, 90);
       setTimeout(function () { if (map2d) map2d.invalidateSize(true); }, 320);
     }
   }
@@ -1411,6 +1512,15 @@
   }
 
   function bindEventos() {
+    bindEl('tab-genially', 'onclick', function () { trocarAba('genially'); });
+    bindEl('btn-genially-full', 'onclick', function () {
+      var st = document.getElementById('genially-stage');
+      if (st && st.requestFullscreen) {
+        st.requestFullscreen().catch(function () { window.open('https://view.genially.com/6b0b24c90304a14cd3ffadf1', '_blank', 'noopener'); });
+      } else {
+        window.open('https://view.genially.com/6b0b24c90304a14cd3ffadf1', '_blank', 'noopener');
+      }
+    });
     bindEl('tab-3d', 'onclick', function () { trocarAba('3d'); });
     bindEl('tab-2d', 'onclick', function () { trocarAba('2d'); });
     bindEl('filtro-classe', 'onchange', function (e) { state.classe = e.target.value; aplicarFiltros(); });
@@ -1446,12 +1556,46 @@
       }, function () { alert('Não foi possível obter sua localização. Libere o GPS no navegador.'); }, { enableHighAccuracy: true, timeout: 10000 });
     });
 
+    // Injetar checkbox "Mover zona inteira" + botao Salvar Direto (localhost) na barra de calibracao
+    var cbInit = document.getElementById('coord-bar');
+    if (cbInit && !document.getElementById('coord-mover-zona')) {
+      var lblZ = document.createElement('label');
+      lblZ.style.cssText = 'display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;cursor:pointer;';
+      lblZ.innerHTML = '<input type="checkbox" id="coord-mover-zona"> Mover zona inteira';
+      cbInit.appendChild(lblZ);
+
+      var ehLoc = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+      if (ehLoc) {
+        var btnSv = document.createElement('button');
+        btnSv.type = 'button';
+        btnSv.id = 'btn-salvar-coord-local';
+        btnSv.className = 'btn btn-primary';
+        btnSv.textContent = '💾 Salvar no JSON';
+        btnSv.onclick = function () {
+          var b = this;
+          b.disabled = true;
+          fetch('/api/salvar-coordenadas', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ coordenadas: state.plaquinhas.map(function (p) { return { codigo: p.codigo, lat: p.lat, lng: p.lng }; }) })
+          }).then(function (r) { return r.json(); }).then(function (j) {
+            var st = document.getElementById('coord-status');
+            if (st) st.textContent = j.ok ? ('💾 Salvo em data/substancias.json (' + j.alterados + ' plaquinhas)! Agora faça git push.') : ('❌ ' + (j.erro || 'Erro ao salvar'));
+          }).finally(function () { b.disabled = false; });
+        };
+        cbInit.appendChild(btnSv);
+      }
+    }
+
     bindEl('btn-modo-coord', 'onclick', function () {
       state.modoCoord = !state.modoCoord;
       this.classList.toggle('ativo', state.modoCoord);
       var cb = document.getElementById('coord-bar');
       if (cb) cb.style.display = state.modoCoord ? 'flex' : 'none';
       if (state.tab !== '2d') trocarAba('2d');
+      else atualizarMarcadores2D();
+      var st = document.getElementById('coord-status');
+      if (st && state.modoCoord) st.textContent = 'Arraste qualquer pin direto no satélite ou clique no mapa para reposicionar.';
     });
 
     bindEl('btn-baixar-json', 'onclick', function () {
@@ -1475,12 +1619,14 @@
     carregarDados().then(function () {
       preencherSelects();
       bindEventos();
-      try { init3D(); } catch (e3d) { console.error(e3d); }
       aplicarFiltros();
       var qGps = new URLSearchParams(window.location.search).get('guiar');
       if (qGps) {
+        trocarAba('2d');
         var alvoGps = state.plaquinhas.find(function (x) { return x.codigo.toUpperCase() === qGps.toUpperCase(); });
-        if (alvoGps) setTimeout(function () { iniciarNavegacaoGPS(alvoGps); }, 250);
+        if (alvoGps) setTimeout(function () { iniciarNavegacaoGPS(alvoGps); }, 260);
+      } else {
+        trocarAba('genially');
       }
     }).catch(function (err) {
       var w = document.getElementById('canvas-3d-wrap');

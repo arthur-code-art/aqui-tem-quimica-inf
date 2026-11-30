@@ -15,6 +15,33 @@ app.get('/plaquinhas', (req, res) => res.sendFile(require('path').join(__dirname
 app.get('/tabela', (req, res) => res.sendFile(require('path').join(__dirname, 'public', 'tabela.html')));
 require('./lib/quimicobot-ia')(app);
 require('./lib/scanner-rotulo')(app);
+
+app.post('/api/salvar-coordenadas', (req, res) => {
+  const h = String(req.hostname || '').toLowerCase();
+  if (h !== 'localhost' && h !== '127.0.0.1' && h !== '::1') {
+    return res.status(403).json({ ok: false, erro: 'Salvamento direto permitido apenas em localhost.' });
+  }
+  try {
+    const lista = Array.isArray(req.body && req.body.coordenadas) ? req.body.coordenadas : [];
+    const subsFile = require('path').join(__dirname, 'data', 'substancias.json');
+    const dados = JSON.parse(require('fs').readFileSync(subsFile, 'utf8'));
+    const mapa = new Map(lista.map((x) => [String(x.codigo).toUpperCase(), x]));
+    let alterados = 0;
+    dados.forEach((s) => (s.ocorrencias || []).forEach((o) => {
+      const novo = mapa.get(String(o.codigo).toUpperCase());
+      if (novo && Number.isFinite(Number(novo.lat)) && Number.isFinite(Number(novo.lng))) {
+        o.lat = Number(Number(novo.lat).toFixed(6));
+        o.lng = Number(Number(novo.lng).toFixed(6));
+        alterados++;
+      }
+    }));
+    require('fs').writeFileSync(subsFile, JSON.stringify(dados, null, 2), 'utf8');
+    return res.json({ ok: true, alterados });
+  } catch (e) {
+    return res.status(500).json({ ok: false, erro: e.message });
+  }
+});
+
 app.get('/api/extras-dados', (req, res) => {
   try {
     const p = require('path').join(__dirname, 'data', 'substancias.json');
